@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVAT 3D Tools</title>
+  <style>
+    body { width: 260px; margin: 0; padding: 16px; background: #112331; color: #ecf7ff; font: 13px/1.45 system-ui, sans-serif; }
+    h1 { margin: 0; font-size: 17px; }
+    p { margin: 6px 0 14px; color: #c2d9e9; }
+    button { width: 100%; padding: 8px 12px; border: 1px solid #72c7bc; border-radius: 6px; color: #e9fff9; background: #1d675e; font: 600 13px system-ui, sans-serif; cursor: pointer; }
+    button[aria-pressed="true"] { background: #193b46; }
+    button:disabled { opacity: .65; cursor: default; }
+    button:focus-visible { outline: 2px solid #83dfff; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <h1>CVAT 3D Tools</h1>
+  <p id="status" role="status">Đang kiểm tra tab CVAT…</p>
+  <button id="toggle" type="button" aria-pressed="false" disabled>Bật công cụ</button>
+  <script src="popup.js"></script>
+</body>
+</html>

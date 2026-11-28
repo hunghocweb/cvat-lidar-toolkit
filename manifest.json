@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "CVAT 3D Tools",
+  "version": "1.1.12",
+  "description": "Lưới LiDAR và hình chiếu cuboid đồng bộ với ảnh camera trên CVAT Local, CVAT Online và CVAT Edufun.",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://app.cvat.ai/*",
+    "https://cvat.edufun.ai/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CVAT 3D Tools",
+    "default_popup": "popup.html"
+  }
+}
